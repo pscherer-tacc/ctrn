@@ -490,16 +490,27 @@ select
     chass.ctx_ipsy_hosp,   -- Child admitted to psych hospital
     chass.ctx_ipsy_meds,   -- Child prescribed psych meds
     mini.mini_primary_dx,  -- Primary diagnosis
-	mini.mini_a2_hid1,     -- Major Depressive Disorder
-	mini.mini_a2_hid2,     -- 
-	mini.mini_a2_hid3,	   -- 
-	mini.mini_b3_hid1,	   -- Suicide Behavior Disorder
-	mini.mini_b3_hid2,	   -- Suicide Behavior Disorder
+	mini.mini_a2_hid1,     -- Major Depressive Disorder Current
+	mini.mini_a2_hid2,     -- Major Depressive Disorder Past
+	mini.mini_a2_hid3,	   -- Major Depressive Disorder Recurrent
+	mini.mini_b3_hid1,	   -- Suicide Behavior Disorder Current
+	mini.mini_b3_hid2,	   -- Suicide Behavior Disorder Early Remission
 	mini.mini_u1_hid1,	   -- Generalized Anxiety Disorder
 	mini.mini_c3_hid1,	   -- Bipolar I Disorder Current
 	mini.mini_c3_hid2,	   -- Bipolar I Disorder Past
 	mini.mini_c5_hid1,	   -- Bipolar II Disoder Current
 	mini.mini_c5_hid2,	   -- Bipolar II Disorder Past
+	mini.mini_ss_d_1_v2_hid1					   -- Panic Disorder Current
+	mini.mini_ss_d_1_v2_hid2					-- Panic Disorder Lifetime
+	mini.mini_ss_e_1_v2_hid1                    -- Agoraphobia Current
+	mini.mini_ss_f_1_v2_hid1                    -- Separtion Anxiety Disorder Current
+	mini.mini_ss_g_1_v2_hid1					-- Social Anxiety Disorder Current
+	mini.mini_ss_h_1_v2_hid1					-- Specific Phobia Current
+	mini.mini_ss_i_1_v2_hid1					-- Obsessive-Compulsive Disorder Current
+	mini.mini_ss_j_1_v2_hid1					-- Post Traumatic Stress Disorder Current
+	mini.mini_ss_k_1_v2_hid1					-- Alcohol Use Disorder Past 12 Months
+	mini.mini_
+	
 	asc_score.report_asc_severity_score,     -- asc severity score
 	scared_score.report_scared_ga_score,     -- scared ga score
 	scared_score.report_scared_paso_score,   -- scared paso score
