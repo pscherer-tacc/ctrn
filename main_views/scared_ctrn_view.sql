@@ -240,6 +240,6 @@ LEFT JOIN rcap_pfh_child AS pfhc
 	AND pfhc.event_name like 'baseline%'
 LEFT JOIN rcap_pfh_parent AS pfhp
   on pfhp.source_subject_id = scared_child.source_subject_id
-WHERE scared_child.scaredc_complete='2'
+--- WHERE scared_child.scaredc_complete='2' Removed this filter on 12/21/26 as per earlier agreement not to use instrument_complete status as a filter criteria 
 ORDER BY sa1.subject_id
 ;
